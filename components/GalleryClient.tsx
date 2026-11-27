@@ -9,7 +9,6 @@ const CATEGORIES: GalleryCategory[] = [
   "All",
   "Home Study Sessions",
   "Teaching Activities",
-  "Faculty & Tutors",
   "Student Activities",
 ];
 
@@ -33,8 +32,8 @@ export function GalleryClient() {
               type="button"
               onClick={() => setActiveCategory(category)}
               className={`rounded-full px-4 py-2 text-xs font-bold transition-colors sm:text-sm ${activeCategory === category
-                  ? "bg-[#0f2942] text-white shadow-sm"
-                  : "bg-white text-slate-700 ring-1 ring-slate-200 hover:bg-slate-100"
+                ? "bg-[#0f2942] text-white shadow-sm"
+                : "bg-white text-slate-700 ring-1 ring-slate-200 hover:bg-slate-100"
                 }`}
             >
               {category}
@@ -65,7 +64,7 @@ export function GalleryClient() {
                 src={photo.image}
                 alt={photo.title}
                 fill
-                className="object-cover transition-transform duration-300 group-hover:scale-105"
+                className="object-cover object-top transition-transform duration-300 group-hover:scale-105"
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               />
               <span className="absolute left-3 top-3 rounded-full bg-[#0f2942]/85 px-3 py-1 text-[11px] font-bold text-amber-300 backdrop-blur-sm">
@@ -111,12 +110,12 @@ export function GalleryClient() {
             >
               <CloseIcon className="h-5 w-5" />
             </button>
-            <div className="relative aspect-[4/3] w-full bg-slate-100">
+            <div className="relative h-[60vh] max-h-[520px] w-full bg-slate-900">
               <Image
                 src={selectedPhoto.image}
                 alt={selectedPhoto.title}
                 fill
-                className="object-cover"
+                className="object-contain"
                 sizes="(max-width: 1024px) 100vw, 768px"
               />
             </div>

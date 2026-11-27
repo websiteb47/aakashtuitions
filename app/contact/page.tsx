@@ -117,11 +117,12 @@ export default function ContactPage() {
             <div className="lg:col-span-7">
               <div className="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm sm:p-9">
                 <h2 className="text-2xl font-extrabold text-[#0f2942]">
-                  Send an Admission Enquiry
+                  Enquiry &amp; Tutor Application
                 </h2>
                 <p className="mt-1.5 text-sm text-slate-600">
-                  Fill in the student&apos;s class, preferred medium (Telugu or
-                  English), and phone number.
+                  Switch between <strong>Student / Parent</strong> to book a
+                  home tutor or <strong>Tutor (Join with Us)</strong> to apply to
+                  teach with us in Guntur.
                 </p>
 
                 <div className="mt-6">

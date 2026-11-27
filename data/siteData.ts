@@ -440,7 +440,6 @@ export type GalleryCategory =
   | "All"
   | "Home Study Sessions"
   | "Teaching Activities"
-  | "Faculty & Tutors"
   | "Student Activities";
 
 export type GalleryPhoto = {
@@ -453,6 +452,42 @@ export type GalleryPhoto = {
 };
 
 export const GALLERY_PHOTOS: GalleryPhoto[] = [
+  {
+    id: "real-study-1",
+    title: "Focused Home Desk Study Session",
+    category: "Home Study Sessions",
+    image: "/images/WhatsApp%20Image%202026-11-25%20at%2010.06.54.jpeg",
+    caption:
+      "Consistent daily practice and neat written work right at the student's home study desk in Guntur.",
+    permissionNote: "Shared with parent/guardian permission",
+  },
+  {
+    id: "real-teaching-1",
+    title: "1-on-1 Guided Home Supervision",
+    category: "Teaching Activities",
+    image: "/images/WhatsApp%20Image%202026-11-25%20at%2010.07.02%20(1).jpeg",
+    caption:
+      "Dedicated home tutor closely observing problem-solving steps and offering calm personal guidance.",
+    permissionNote: "Shared with parent/guardian permission",
+  },
+  {
+    id: "real-teaching-2",
+    title: "Personal Attention During Practice",
+    category: "Teaching Activities",
+    image: "/images/WhatsApp%20Image%202026-11-25%20at%2010.07.02.jpeg",
+    caption:
+      "Real-time notebook review and instant doubt clarification in a quiet, supportive home atmosphere.",
+    permissionNote: "Shared with parent/guardian permission",
+  },
+  {
+    id: "real-student-1",
+    title: "Early Foundation Number Practice",
+    category: "Student Activities",
+    image: "/images/WhatsApp%20Image%202026-11-25%20at%2010.06.52.jpeg",
+    caption:
+      "Young learner practicing grid number writing with neatness and focus during a home tuition session.",
+    permissionNote: "Shared with parent/guardian permission",
+  },
   {
     id: "study-1",
     title: "1-on-1 Home Study Table Session",
@@ -468,22 +503,5 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     image: "/images/gallery-teaching.jpg",
     caption:
       "Home tutor checking individual steps, clarifying doubts on the spot, and building neat problem-solving habits.",
-  },
-  {
-    id: "faculty-1",
-    title: "Dedicated Aakash Bright Kids Tutors",
-    category: "Faculty & Tutors",
-    image: "/images/gallery-faculty.jpg",
-    caption:
-      "Our approachable and experienced home tutors committed to academic excellence and personal student care.",
-  },
-  {
-    id: "student-1",
-    title: "Guided Home Practice & Activity Session",
-    category: "Student Activities",
-    image: "/images/gallery-student-activity.jpg",
-    caption:
-      "Young learners building confidence through worksheets, flashcards, and guided practice with tutor supervision.",
-    permissionNote: "Shared with parent/guardian permission",
   },
 ];
