@@ -81,19 +81,19 @@ export default function MethodologyPage() {
                 label: "Monday – Thursday",
                 title: "Concept Teaching & Guided Practice",
                 detail:
-                  "New topics taught from first principles with board examples, bilingual explanation, and daily notebook checks.",
+                  "New topics taught from first principles at home with bilingual explanation, clear examples, and daily notebook checks.",
               },
               {
                 label: "Friday",
                 title: "Revision & Doubt Clarification",
                 detail:
-                  "Dedicated doubt-clearing clinic to revisit tricky problems and strengthen weak areas before testing.",
+                  "Dedicated home revision session to revisit tricky problems and strengthen weak areas before testing.",
               },
               {
                 label: "Saturday / Sunday",
-                title: "Assessments & Progress Updates",
+                title: "Home Tests & Progress Updates",
                 detail:
-                  "Chapter tests, model papers, and parent progress updates to keep every student steadily on track.",
+                  "Chapter tests, model papers, and direct parent progress updates to keep every student steadily on track.",
               },
             ].map((block) => (
               <div
@@ -118,7 +118,7 @@ export default function MethodologyPage() {
               href="/courses"
               className="inline-flex items-center gap-2 rounded-xl bg-[#0f2942] px-6 py-3 text-sm font-bold text-white hover:bg-[#193e63] transition-colors"
             >
-              <span>Browse Courses &amp; Batches</span>
+              <span>Browse Home Tuition Programs</span>
               <ArrowRightIcon className="h-4 w-4" />
             </Link>
           </div>

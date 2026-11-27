@@ -27,11 +27,9 @@ export function ContactForm() {
     setSubmitted(true);
   };
 
-  const whatsappPrefilledText = `Hello Aakash Bright Kids, my name is ${
-    studentName || "a parent/student"
-  }. I would like to enquire about ${course || "admissions"} (${medium} Medium). Contact: ${
-    parentPhone || "Not specified"
-  }. ${message ? `Notes: ${message}` : ""}`;
+  const whatsappPrefilledText = `Hello Aakash Bright Kids, my name is ${studentName || "a parent/student"
+    }. I would like to enquire about 1-on-1 home tuition for ${course || "admissions"} (${medium} Medium). Contact: ${parentPhone || "Not specified"
+    }. ${message ? `Notes: ${message}` : ""}`;
 
   if (submitted) {
     return (
@@ -148,11 +146,10 @@ export function ContactForm() {
                 key={option}
                 type="button"
                 onClick={() => setMedium(option)}
-                className={`rounded-xl border px-4 py-2.5 text-sm font-bold transition-colors ${
-                  medium === option
+                className={`rounded-xl border px-4 py-2.5 text-sm font-bold transition-colors ${medium === option
                     ? "border-[#0f2942] bg-[#0f2942] text-white"
                     : "border-slate-300 bg-white text-slate-700 hover:bg-slate-50"
-                }`}
+                  }`}
               >
                 {option} Medium
               </button>
@@ -173,7 +170,7 @@ export function ContactForm() {
           rows={4}
           value={message}
           onChange={(e) => setMessage(e.target.value)}
-          placeholder="Tell us about the student's current class, subjects needed, or preferred batch timing..."
+          placeholder="Tell us your area in Guntur, the student's class, subjects needed, and preferred home visit timing..."
           className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-[#0f2942] outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-200"
         />
       </div>

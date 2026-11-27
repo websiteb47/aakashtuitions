@@ -7,9 +7,9 @@ import { CloseIcon, ShieldCheckIcon } from "./Icons";
 
 const CATEGORIES: GalleryCategory[] = [
   "All",
-  "Classroom Photos",
+  "Home Study Sessions",
   "Teaching Activities",
-  "Faculty Photos",
+  "Faculty & Tutors",
   "Student Activities",
 ];
 
@@ -32,11 +32,10 @@ export function GalleryClient() {
               key={category}
               type="button"
               onClick={() => setActiveCategory(category)}
-              className={`rounded-full px-4 py-2 text-xs font-bold transition-colors sm:text-sm ${
-                activeCategory === category
+              className={`rounded-full px-4 py-2 text-xs font-bold transition-colors sm:text-sm ${activeCategory === category
                   ? "bg-[#0f2942] text-white shadow-sm"
                   : "bg-white text-slate-700 ring-1 ring-slate-200 hover:bg-slate-100"
-              }`}
+                }`}
             >
               {category}
             </button>

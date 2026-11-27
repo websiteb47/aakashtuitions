@@ -16,7 +16,7 @@ import {
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about Aakash Bright Kids tuition centre in Guntur—our vision, mission, teaching methodology, key strengths, and faculty team.",
+    "Learn about Aakash Bright Kids home tuitions in Guntur—our vision, mission, teaching methodology, key strengths, and verified home tutors.",
 };
 
 export default function AboutPage() {
@@ -25,26 +25,27 @@ export default function AboutPage() {
       <PageHero
         badge="About Aakash Bright Kids"
         breadcrumb="About Us"
-        title="Nurturing Strong Foundations & Academic Confidence in Guntur"
-        description="From joyful LKG beginnings to Graduation and competitive exams like IIT-JEE and IIIT, Aakash Bright Kids pairs dedicated faculty with personal mentoring."
+        title="Nurturing Strong Foundations With 1-on-1 Home Tuitions in Guntur"
+        description="From joyful LKG beginnings to Graduation and competitive exams like IIT-JEE and IIIT, Aakash Bright Kids brings verified tutors right to your home."
       />
 
-      {/* About the Tuition Centre */}
+      {/* About Our Home Tuition Service */}
       <section className="py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-6">
               <span className="inline-flex items-center rounded-full bg-amber-100 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-amber-900">
-                About the Tuition Centre
+                About Our Home Tuitions
               </span>
               <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[#0f2942]">
-                A Trusted Learning Partner for Every Stage of Education
+                A Trusted Home Learning Partner for Every Stage of Education
               </h2>
               <p className="mt-4 text-base leading-relaxed text-slate-600">
                 Aakash Bright Kids was founded in{" "}
                 <strong>{SITE_INFO.locationShort}</strong> with a clear purpose:
-                to give students a calm, structured, and encouraging environment
-                where true understanding comes before memorization.
+                to give students personalized 1-on-1 mentoring inside the calm,
+                safe comfort of their own home—where true understanding comes
+                before memorization.
               </p>
               <p className="mt-3 text-base leading-relaxed text-slate-600">
                 Whether a young child needs patient guidance in{" "}
@@ -92,7 +93,7 @@ export default function AboutPage() {
                 Our Vision
               </h2>
               <p className="mt-3 text-base leading-relaxed text-slate-600">
-                To be Guntur&apos;s most trusted educational sanctuary where
+                To be Guntur&apos;s most trusted home tuition network where
                 every learner—from kindergarten to graduation—develops deep
                 conceptual clarity, independent thinking, and the confidence to
                 excel in school, university, and competitive exams.
@@ -117,8 +118,8 @@ export default function AboutPage() {
                 <li className="flex items-start gap-2.5">
                   <CheckCircleIcon className="mt-1 h-4 w-4 shrink-0 text-emerald-600" />
                   <span>
-                    Maintain small batches so every student receives individual
-                    attention and timely doubt clarification.
+                    Provide dedicated 1-on-1 home tutors so every student
+                    receives undivided attention and instant doubt resolution.
                   </span>
                 </li>
                 <li className="flex items-start gap-2.5">
@@ -207,8 +208,8 @@ export default function AboutPage() {
                 text: "Regular test scores, attendance follow-ups, and one-on-one parent discussions on improvement areas.",
               },
               {
-                title: "Safe & Disciplined Campus",
-                text: "Respectful, well-supervised classrooms where students feel encouraged to learn and grow.",
+                title: "Safe Learning at Home",
+                text: "Verified tutors teach right at your home—giving parents complete peace of mind and zero travel hassle.",
               },
             ].map((strength) => (
               <div
@@ -248,7 +249,7 @@ export default function AboutPage() {
               href="/contact"
               className="inline-flex items-center gap-2 self-start rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-bold text-[#0f2942] hover:bg-slate-50"
             >
-              <span>Meet Our Faculty at Centre</span>
+              <span>Book a Home Tutor</span>
               <ArrowRightIcon className="h-4 w-4" />
             </Link>
           </div>

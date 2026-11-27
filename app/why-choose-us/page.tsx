@@ -33,8 +33,8 @@ export default function WhyChooseUsPage() {
       <PageHero
         badge="Why Choose Us"
         breadcrumb="Why Choose Us"
-        title="A Safe, Supportive & Exam-Ready Coaching Centre in Guntur"
-        description="Parents trust Aakash Bright Kids because we combine strong academics with genuine care, discipline, and personal follow-up."
+        title="Trusted 1-on-1 Home Tuitions in Guntur — Right at Your Doorstep"
+        description="Parents trust Aakash Bright Kids because we bring experienced tutors home—combining strong academics with personal care, flexibility, and safety."
       />
 
       {/* Five Core Pillars */}
@@ -78,8 +78,9 @@ export default function WhyChooseUsPage() {
                   Every Student Deserves Personal Attention
                 </h2>
                 <p className="mt-2.5 text-sm leading-relaxed text-slate-200">
-                  Visit our Guntur centre to see our classrooms, meet our
-                  teachers, and book a trial assessment for your child.
+                  Book a personalized 1-on-1 home tuition trial in Guntur—our
+                  experienced tutor comes directly to your home at your
+                  convenient time.
                 </p>
               </div>
               <div className="mt-6">
@@ -87,7 +88,7 @@ export default function WhyChooseUsPage() {
                   href="/contact"
                   className="inline-flex items-center gap-2 rounded-xl bg-amber-500 px-5 py-3 text-sm font-bold text-[#0f2942] hover:bg-amber-400 transition-colors"
                 >
-                  <span>Schedule a Visit</span>
+                  <span>Book a Home Tutor</span>
                   <ArrowRightIcon className="h-4 w-4" />
                 </Link>
               </div>
@@ -103,8 +104,8 @@ export default function WhyChooseUsPage() {
             <div className="overflow-hidden rounded-3xl border border-slate-200 bg-[#fbf9f5] p-2.5 shadow-sm">
               <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
                 <Image
-                  src="/images/gallery-classroom.jpg"
-                  alt="Clean and safe classroom at Aakash Bright Kids Guntur"
+                  src="/images/home-tuition-hero.jpg"
+                  alt="1-on-1 home tuition session at student's home in Guntur"
                   fill
                   className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 45vw"
@@ -114,15 +115,15 @@ export default function WhyChooseUsPage() {
           </div>
           <div className="lg:col-span-6">
             <span className="inline-flex items-center rounded-full bg-emerald-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-emerald-800 ring-1 ring-emerald-200">
-              Safe &amp; Trusted Environment
+              Safe Learning at Home
             </span>
             <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[#0f2942]">
               Designed for Calm Focus &amp; Parent Peace of Mind
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
-              Our Guntur classrooms are thoughtfully organized with comfortable
-              seating, bright lighting, clear boards, and attentive faculty
-              supervision throughout study hours.
+              Because our tutors teach right at your own home in Guntur,
+              students learn without travel fatigue or classroom distractions—and
+              parents stay closely connected with every lesson.
             </p>
             <div className="mt-6 grid gap-4 sm:grid-cols-2">
               {TESTIMONIALS.slice(0, 2).map((item) => (

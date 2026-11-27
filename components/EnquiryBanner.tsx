@@ -3,8 +3,8 @@ import { SITE_INFO, getWhatsAppLink } from "@/data/siteData";
 import { ArrowRightIcon, PhoneIcon, WhatsAppIcon } from "./Icons";
 
 export function EnquiryBanner({
-  title = "Admissions Open for New Batches in Guntur",
-  subtitle = "Speak with our academic coordinator to find the right batch in Telugu or English medium for your child.",
+  title = "Book a Dedicated Home Tutor in Guntur",
+  subtitle = "Speak with our coordinator to arrange personalized 1-on-1 home tuition in Telugu or English medium right at your doorstep.",
 }: {
   title?: string;
   subtitle?: string;

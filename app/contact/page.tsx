@@ -14,7 +14,7 @@ import {
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Contact Aakash Bright Kids in Guntur for tuition & competitive exam admissions. Call +91 77949 14477, enquire on WhatsApp, submit the contact form, or view Google Maps location.",
+    "Book 1-on-1 home tuitions with Aakash Bright Kids in Guntur. Call +91 77949 14477, enquire on WhatsApp, submit the contact form, or view our Guntur service area on Google Maps.",
 };
 
 export default function ContactPage() {
@@ -23,8 +23,8 @@ export default function ContactPage() {
       <PageHero
         badge="Contact Us"
         breadcrumb="Contact Us"
-        title="Get in Touch With Aakash Bright Kids, Guntur"
-        description="Call us, send a quick WhatsApp enquiry, or fill out the contact form below to learn about batch timings, fee details, and admissions."
+        title="Book a Home Tutor in Guntur With Aakash Bright Kids"
+        description="Call us, send a quick WhatsApp enquiry, or fill out the contact form below to arrange 1-on-1 home tuition timings and tutor matching."
       />
 
       <section className="py-16 sm:py-20">
@@ -37,8 +37,8 @@ export default function ContactPage() {
                   Direct Contact Details
                 </h2>
                 <p className="mt-2 text-sm text-slate-600">
-                  Reach our Guntur academic coordinator directly for LKG to
-                  Graduation &amp; Competitive Exam batch details.
+                  Reach our Guntur home tuition coordinator directly for LKG to
+                  Graduation &amp; Competitive Exam tutor availability.
                 </p>
 
                 <div className="mt-6 space-y-5">
@@ -102,7 +102,7 @@ export default function ContactPage() {
                     </span>
                     <div>
                       <div className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                        Centre Timings
+                        Home Visit Timings
                       </div>
                       <p className="mt-0.5 text-sm font-medium text-slate-700">
                         {SITE_INFO.timings}
@@ -146,10 +146,10 @@ export default function ContactPage() {
                 <MapPinIcon className="h-5 w-5 text-amber-600" />
                 <div>
                   <h2 className="text-base font-extrabold text-[#0f2942]">
-                    Find Us in {SITE_INFO.locationShort}
+                    Home Tuition Coverage in {SITE_INFO.locationShort}
                   </h2>
                   <p className="text-xs text-slate-500">
-                    Google Maps integration for Guntur campus directions
+                    Google Maps view of our Guntur home tuition service area
                   </p>
                 </div>
               </div>

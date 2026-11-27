@@ -6,8 +6,8 @@ export const SITE_INFO = {
   whatsappNumber: "917794914477",
   whatsappBaseUrl: "https://wa.me/917794914477",
   locationShort: "Guntur, Andhra Pradesh",
-  addressLine: "Aakash Bright Kids Tuition & Coaching Centre, Guntur, Andhra Pradesh, India",
-  timings: "Mon – Sat: 6:30 AM – 8:30 PM | Sunday: Special Doubt & Test Sessions",
+  addressLine: "1-on-1 Home Tuition Service across Guntur, Andhra Pradesh, India",
+  timings: "Mon – Sun: Flexible Home Visit Timings (6:00 AM – 9:00 PM)",
   email: "admissions@aakashbrightkids.in",
   mapsEmbedUrl:
     "https://maps.google.com/maps?q=Guntur,Andhra+Pradesh,India&t=&z=13&ie=UTF8&iwloc=&output=embed",
@@ -17,7 +17,7 @@ export const SITE_INFO = {
 
 export function getWhatsAppLink(customMessage?: string): string {
   const defaultMsg =
-    "Hello Aakash Bright Kids, I would like to enquire about admissions and batch details.";
+    "Hello Aakash Bright Kids, I would like to enquire about 1-on-1 home tuition in Guntur.";
   const text = encodeURIComponent(customMessage || defaultMsg);
   return `${SITE_INFO.whatsappBaseUrl}?text=${text}`;
 }
@@ -54,14 +54,14 @@ export const COURSE_CATEGORIES: CourseCategory[] = [
     id: "early-education",
     title: "Early Education",
     subtitle:
-      "Joyful, nurturing foundational learning that builds curiosity, phonics fluency, and early number sense.",
+      "Gentle, caring 1-on-1 home tuition that builds curiosity, phonics fluency, handwriting, and early number sense right at home.",
     badge: "LKG & UKG",
     courses: [
       {
         id: "lkg",
         name: "LKG (Lower Kindergarten)",
         description:
-          "Gentle introduction to alphabets, phonics, counting, storytelling, and fine-motor habits in a caring, safe environment.",
+          "Patient home tutor guidance for alphabets, phonics, counting, storytelling, and fine-motor habits in the comfort and safety of your home.",
         subjects: [
           "English Phonics & Rhymes",
           "Telugu Varnamala",
@@ -69,13 +69,13 @@ export const COURSE_CATEGORIES: CourseCategory[] = [
           "General Awareness & Drawing",
         ],
         medium: "Telugu / English",
-        highlight: "Activity-led & Care-Focused",
+        highlight: "1-on-1 Home Care",
       },
       {
         id: "ukg",
         name: "UKG (Upper Kindergarten)",
         description:
-          "Prepares young learners for primary school with confident reading, two-digit numbers, neat handwriting, and joyful classroom habits.",
+          "Prepares young learners for primary school with confident reading, two-digit numbers, neat handwriting, and joyful home study habits.",
         subjects: [
           "Reading & Sentence Building",
           "Telugu Reading & Writing",
@@ -83,7 +83,7 @@ export const COURSE_CATEGORIES: CourseCategory[] = [
           "EVS & Conversation Skills",
         ],
         medium: "Telugu / English",
-        highlight: "School-Readiness Bridge",
+        highlight: "School-Readiness at Home",
       },
     ],
   },
@@ -91,14 +91,14 @@ export const COURSE_CATEGORIES: CourseCategory[] = [
     id: "school-education",
     title: "School Education",
     subtitle:
-      "Structured concept-first tuition for State (AP SSC) and CBSE students with regular tests and personal follow-up.",
+      "Personalized concept-first home tuition for State (AP SSC) and CBSE students with daily homework help and regular tests.",
     badge: "Classes 1 – 10",
     courses: [
       {
         id: "classes-1-5",
         name: "Classes 1–5 (Primary Foundation)",
         description:
-          "Builds rock-solid fundamentals in reading comprehension, arithmetic accuracy, handwriting, and daily homework discipline.",
+          "Dedicated home tutor support building rock-solid fundamentals in reading comprehension, arithmetic accuracy, handwriting, and daily homework discipline.",
         subjects: [
           "Mathematics",
           "English Grammar & Reading",
@@ -106,13 +106,13 @@ export const COURSE_CATEGORIES: CourseCategory[] = [
           "Environmental Science (EVS)",
         ],
         medium: "Telugu / English",
-        highlight: "Daily Homework & Concept Support",
+        highlight: "Daily Homework & Basics",
       },
       {
         id: "classes-6-8",
         name: "Classes 6–8 (Middle School Concept Builder)",
         description:
-          "Deepens analytical thinking in Science and Mathematics while introducing logical reasoning and early competitive foundations.",
+          "One-on-one mentoring that deepens analytical thinking in Science and Mathematics while introducing logical reasoning and early competitive foundations.",
         subjects: [
           "Mathematics",
           "Physical & Biological Science",
@@ -126,7 +126,7 @@ export const COURSE_CATEGORIES: CourseCategory[] = [
         id: "classes-9-10",
         name: "Classes 9–10 (Board Exam Excellence)",
         description:
-          "Intensive board preparation with chapter-wise tests, model question papers, answer-presentation coaching, and rank improvement tracking.",
+          "Focused home preparation for board exams with chapter-wise tests, model question papers, answer-presentation coaching, and score tracking.",
         subjects: [
           "Mathematics (Paper I & II)",
           "Physics & Chemistry",
@@ -142,14 +142,14 @@ export const COURSE_CATEGORIES: CourseCategory[] = [
     id: "intermediate",
     title: "Intermediate",
     subtitle:
-      "Rigorous subject mastery for Junior and Senior Intermediate students balancing IPE board scores and entrance aptitude.",
+      "Dedicated subject home tutors for Junior and Senior Intermediate students balancing IPE board scores and entrance aptitude.",
     badge: "1st & 2nd Year",
     courses: [
       {
         id: "inter-1st-year",
         name: "Intermediate 1st Year (MPC / BiPC / CEC)",
         description:
-          "Smooth transition from Class 10 to Intermediate depth with derivation clarity, problem-solving drills, and weekly cumulative tests.",
+          "Smooth transition from Class 10 to Intermediate depth with personal derivation clarity, problem-solving drills, and weekly home tests.",
         subjects: [
           "Mathematics (1A & 1B) / Botany & Zoology",
           "Physics & Chemistry",
@@ -163,7 +163,7 @@ export const COURSE_CATEGORIES: CourseCategory[] = [
         id: "inter-2nd-year",
         name: "Intermediate 2nd Year (MPC / BiPC / CEC)",
         description:
-          "High-scoring board revision combined with timed mock examinations, error analysis, and dedicated doubt-clearing clinics.",
+          "High-scoring board revision at home combined with timed practice papers, error analysis, and instant doubt resolution.",
         subjects: [
           "Mathematics (2A & 2B) / Biology",
           "Physics & Chemistry",
@@ -179,14 +179,14 @@ export const COURSE_CATEGORIES: CourseCategory[] = [
     id: "degree-graduation",
     title: "Degree & Graduation",
     subtitle:
-      "Focused undergraduate and graduate-level subject support tailored to semester syllabi, practicals, and core concepts.",
+      "One-on-one undergraduate and graduate-level home tuition tailored to semester syllabi, practicals, and core subjects.",
     badge: "UG & PG Support",
     courses: [
       {
         id: "degree-graduation-support",
         name: "Undergraduate & Graduate Subject Support",
         description:
-          "Targeted mentoring for B.Sc, B.Com, B.A, and graduate learners who need clear conceptual explanations, problem-solving practice, and semester exam readiness.",
+          "Targeted home tutoring for B.Sc, B.Com, B.A, and graduate learners who need clear conceptual explanations, problem-solving practice, and semester exam readiness.",
         subjects: [
           "B.Sc Mathematics, Physics & Chemistry",
           "Statistics & Computer Science Fundamentals",
@@ -202,28 +202,28 @@ export const COURSE_CATEGORIES: CourseCategory[] = [
     id: "competitive-exams",
     title: "Competitive Exams",
     subtitle:
-      "Strategic coaching built on conceptual depth, speed, accuracy, and exam temperament for top entrance tests.",
+      "Personalized 1-on-1 home mentoring built on conceptual depth, speed, accuracy, and exam temperament for top entrance tests.",
     badge: "Entrances & Olympiads",
     courses: [
       {
         id: "iit-jee",
         name: "IIT-JEE Preparation (Foundation & Mains)",
         description:
-          "Multi-concept problem solving in Physics, Chemistry, and Mathematics with daily practice sheets (DPPs), rank boosters, and mock test analytics.",
+          "Dedicated home coaching for multi-concept problem solving in Physics, Chemistry, and Mathematics with daily practice sheets and mock test reviews.",
         subjects: [
           "Engineering Mathematics",
           "Mechanics, Electrodynamics & Modern Physics",
           "Physical, Organic & Inorganic Chemistry",
-          "Full-Length CBT Practice Tests",
+          "Full-Length Practice Test Analysis",
         ],
         medium: "Telugu / English",
-        highlight: "Concept-to-Rank Coaching",
+        highlight: "1-on-1 Rank Mentoring",
       },
       {
         id: "iiit-entrance",
         name: "IIIT Entrance Preparation (RGUKT & Foundation)",
         description:
-          "Specialized preparation targeting RGUKT IIIT entrance patterns and Class 10 merit benchmarks with high-accuracy objective drills.",
+          "Focused home preparation targeting RGUKT IIIT entrance patterns and Class 10 merit benchmarks with high-accuracy objective drills.",
         subjects: [
           "Core Mathematics & Problem Solving",
           "Physical Science (Physics & Chemistry)",
@@ -237,12 +237,12 @@ export const COURSE_CATEGORIES: CourseCategory[] = [
         id: "other-competitive",
         name: "Other Approved Competitive Exams",
         description:
-          "Structured coaching for AP EAPCET / EAMCET, POLYCET, APRJC, Navodaya, Sainik School, and Mathematics/Science Olympiads.",
+          "Individual home coaching for AP EAPCET / EAMCET, POLYCET, APRJC, Navodaya, Sainik School, and Mathematics/Science Olympiads.",
         subjects: [
           "Quantitative Aptitude & Logical Reasoning",
           "Physics, Chemistry & Mathematics / Biology",
           "Previous Years Question Paper Drills",
-          "Speed & Accuracy Workshops",
+          "Speed & Accuracy Practice",
         ],
         medium: "Telugu / English",
         highlight: "POLYCET • EAPCET • APRJC • Olympiads",
@@ -255,13 +255,13 @@ export const HOME_WHY_CHOOSE_US = [
   {
     title: "Experienced Teachers",
     description:
-      "Dedicated subject specialists who explain every topic from the basics and adapt to each student's pace in Telugu or English medium.",
+      "Verified subject specialists visit your home, explain every topic from the basics, and teach comfortably in Telugu or English medium.",
     icon: "award" as const,
   },
   {
     title: "Individual Attention",
     description:
-      "Small, focused batches ensure every learner is noticed, guided personally, and encouraged to ask questions freely.",
+      "Dedicated 1-on-1 home tuition means 100% of the tutor's focus is on your child—no crowded rooms, no hesitation to ask questions.",
     icon: "users" as const,
   },
   {
@@ -273,7 +273,7 @@ export const HOME_WHY_CHOOSE_US = [
   {
     title: "Regular Tests and Progress Reports",
     description:
-      "Weekly topic assessments and transparent parent progress reports help spot learning gaps early and build steady confidence.",
+      "Weekly home tests and transparent parent progress updates help spot learning gaps early and build steady exam confidence.",
     icon: "chart" as const,
   },
 ];
@@ -281,19 +281,19 @@ export const HOME_WHY_CHOOSE_US = [
 export const TESTIMONIALS = [
   {
     quote:
-      "My daughter joined in Class 8 when she struggled with Mathematics. Within a few months at Aakash Bright Kids, her fear disappeared and she scored 96% in her Class 10 Board Exams.",
+      "My daughter started home tuition in Class 8 when she struggled with Mathematics. Within a few months with Aakash Bright Kids, her fear disappeared and she scored 96% in her Class 10 Board Exams.",
     author: "Smt. Padmavathi R.",
     role: "Parent of Class 10 Student, Guntur",
   },
   {
     quote:
-      "The teachers explain Intermediate Physics and Maths in such a clear, step-by-step way. Weekly tests and personal doubt sessions helped me gain confidence for JEE Mains.",
+      "Having a dedicated tutor come home for Intermediate Physics and Maths made a huge difference. Weekly tests and personal doubt clearing helped me gain confidence for JEE Mains.",
     author: "Karthikeya V.",
     role: "Intermediate 2nd Year & IIT-JEE Aspirant",
   },
   {
     quote:
-      "As working parents, we deeply appreciate the safe atmosphere and regular progress updates. Both Telugu and English clarity helped our son improve across every subject.",
+      "As working parents, home tuition gives us complete peace of mind—no travel stress and total safety at home. Regular updates in both Telugu and English helped our son improve in every subject.",
     author: "Sri Srinivas Rao K.",
     role: "Parent of Class 6 Student, Guntur",
   },
@@ -304,66 +304,66 @@ export const METHODOLOGY_PILLARS = [
     step: "01",
     title: "Concept-Based Teaching",
     summary:
-      "Every chapter begins with foundational intuition, real-life examples, and visual board explanations before moving to textbook problems.",
+      "Every chapter begins with foundational intuition, real-life examples, and clear explanations at your home study table before moving to textbook problems.",
     points: [
       "Strong fundamentals from LKG phonics to Degree & JEE derivations",
       "Bilingual clarity available in both Telugu and English mediums",
-      "Structured chapter notes for effortless revision",
+      "Custom chapter notes tailored to the student's textbook and syllabus",
     ],
   },
   {
     step: "02",
     title: "Individual Attention",
     summary:
-      "No student is left behind in a crowded hall. Mentors actively observe classwork, notebook discipline, and comprehension daily.",
+      "Unlike group classes, 1-on-1 home tuition gives the student undivided focus. The tutor observes every step, notebook habit, and concept gap live.",
     points: [
-      "Controlled batch sizes for meaningful teacher-student interaction",
-      "Pace adjusted for shy, foundational, or advanced learners",
-      "Direct mentor check-ins after every unit test",
+      "100% personal focus during every home visit",
+      "Pace adjusted daily for shy, foundational, or fast learners",
+      "Direct communication with parents right after sessions",
     ],
   },
   {
     step: "03",
     title: "Practice Sessions",
     summary:
-      "Knowledge turns into exam confidence only through guided, consistent practice inside and outside the classroom.",
+      "Knowledge turns into exam confidence through supervised daily practice sitting alongside the tutor at home.",
     points: [
-      "Daily supervised worksheets and problem-solving drills",
+      "Guided worksheets, homework completion, and problem-solving drills",
       "Graded difficulty progression from basic to competitive level",
-      "Answer-writing and presentation practice for board exams",
+      "Answer-writing and neat presentation coaching for board exams",
     ],
   },
   {
     step: "04",
     title: "Regular Assessments",
     summary:
-      "Frequent, low-stress weekly and monthly tests build exam stamina and remove last-minute test anxiety.",
+      "Frequent, low-stress weekly and monthly tests conducted at home build exam stamina and remove last-minute test anxiety.",
     points: [
       "Weekly chapter quizzes and cumulative monthly tests",
-      "Board-pattern model exams and OMR/CBT competitive mocks",
-      "Detailed paper review showing exact marks lost and why",
+      "Board-pattern model exams and competitive practice papers",
+      "Immediate paper correction showing exact marks lost and why",
     ],
   },
   {
     step: "05",
     title: "Student Progress Tracking",
     summary:
-      "Parents stay informed at every milestone with clear performance records, attendance insights, and actionable improvement plans.",
+      "Parents stay informed at every milestone with clear performance feedback, study consistency notes, and actionable improvement plans.",
     points: [
-      "Periodic progress cards shared directly with parents",
+      "Regular progress updates shared directly with parents at home",
       "Subject-wise strength and gap identification",
-      "Targeted remedial plans before major school or board exams",
+      "Targeted revision plans before school unit tests and board exams",
     ],
   },
   {
     step: "06",
     title: "Doubt Clarification",
     summary:
-      "Students are encouraged to ask every question—big or small—until the concept clicks completely.",
+      "Without peer pressure, students ask every question—big or small—until the concept clicks completely.",
     points: [
-      "Dedicated post-class and weekend doubt-clearing clinics",
-      "One-on-one help for missed classes or tough topics",
-      "Supportive environment where asking doubts is celebrated",
+      "Immediate on-the-spot doubt resolution during every visit",
+      "Extra revision before tough chapters or upcoming exams",
+      "Supportive 1-on-1 atmosphere where every question is welcomed",
     ],
   },
 ];
@@ -372,20 +372,20 @@ export const WHY_CHOOSE_FEATURES = [
   {
     title: "Experienced Faculty",
     description:
-      "Learn from seasoned educators who bring deep subject expertise across Primary, High School, Intermediate, Degree, and IIT-JEE / IIIT entrance coaching.",
-    highlight: "Dedicated Subject Specialists",
+      "Learn from verified, experienced home tutors who bring deep subject expertise across Primary, High School, Intermediate, Degree, and IIT-JEE / IIIT preparation.",
+    highlight: "Verified Home Tutors",
   },
   {
     title: "Personal Attention",
     description:
-      "Every student receives individual mentoring, notebook checks, and customized guidance tailored to their unique strengths and learning needs.",
-    highlight: "Small Batch Mentoring",
+      "Every student receives dedicated 1-on-1 mentoring, daily notebook supervision, and a study plan tailored to their exact strengths and pace.",
+    highlight: "100% 1-on-1 Focus",
   },
   {
     title: "Flexible Learning Support",
     description:
-      "Convenient batch timings, bilingual instruction in Telugu and English mediums, and extra catch-up sessions ensure school and college schedules stay stress-free.",
-    highlight: "Telugu & English Mediums",
+      "Choose morning or evening home visit slots that fit school and college timings, with instruction in Telugu or English medium and zero commute stress.",
+    highlight: "Flexible Home Timings",
   },
   {
     title: "Exam-Focused Preparation",
@@ -396,51 +396,51 @@ export const WHY_CHOOSE_FEATURES = [
   {
     title: "Safe and Trusted Learning Environment",
     description:
-      "A disciplined, warm, and respectful campus in Guntur where young children and senior students alike feel secure, motivated, and valued by parents.",
-    highlight: "Parent-Trusted Campus",
+      "Learning takes place right inside your own home in Guntur—giving parents complete safety, visibility, and peace of mind.",
+    highlight: "Safety at Your Home",
   },
 ];
 
 export const FACULTY_PROFILES = [
   {
     name: "Mathematics & IIT-JEE Wing",
-    role: "Senior Faculty Team",
+    role: "Senior Home Tutors",
     qualification: "M.Sc. Mathematics / B.Tech Educators",
     experience: "10+ Years Teaching Experience",
     focus:
-      "Specialists in School Maths, Intermediate MPC, Degree Mathematics, and IIT-JEE / IIIT problem solving.",
+      "Specialists providing home tuition for School Maths, Intermediate MPC, Degree Mathematics, and IIT-JEE / IIIT problem solving.",
   },
   {
     name: "Physical & Biological Sciences Wing",
-    role: "Science & BiPC Mentors",
+    role: "Science & BiPC Home Mentors",
     qualification: "M.Sc. Physics, Chemistry & Life Sciences",
     experience: "8+ Years Teaching Experience",
     focus:
-      "Hands-on conceptual clarity for Classes 6–10, Intermediate Physics/Chemistry/Biology, and EAPCET/IIIT preparation.",
+      "1-on-1 conceptual clarity at home for Classes 6–10, Intermediate Physics/Chemistry/Biology, and EAPCET/IIIT preparation.",
   },
   {
     name: "Early & Primary Foundation Wing",
-    role: "LKG – Class 5 Educators",
+    role: "LKG – Class 5 Home Educators",
     qualification: "B.Ed. & Early Childhood Specialists",
     experience: "7+ Years Teaching Experience",
     focus:
-      "Patient, caring mentors guiding phonics, bilingual reading (Telugu & English), handwriting, and arithmetic.",
+      "Patient, caring home tutors guiding phonics, bilingual reading (Telugu & English), handwriting, and arithmetic.",
   },
   {
     name: "Commerce, Languages & Degree Wing",
-    role: "UG & Humanities Faculty",
+    role: "UG & Humanities Home Tutors",
     qualification: "M.Com, M.A. English & Telugu Scholars",
     experience: "9+ Years Teaching Experience",
     focus:
-      "Dedicated coaching for CEC, B.Com Accounting & Finance, English grammar, and Telugu literature.",
+      "Dedicated home coaching for CEC, B.Com Accounting & Finance, English grammar, and Telugu literature.",
   },
 ];
 
 export type GalleryCategory =
   | "All"
-  | "Classroom Photos"
+  | "Home Study Sessions"
   | "Teaching Activities"
-  | "Faculty Photos"
+  | "Faculty & Tutors"
   | "Student Activities";
 
 export type GalleryPhoto = {
@@ -454,20 +454,12 @@ export type GalleryPhoto = {
 
 export const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
-    id: "classroom-1",
-    title: "Bright & Organized Study Classroom",
-    category: "Classroom Photos",
-    image: "/images/gallery-classroom.jpg",
+    id: "study-1",
+    title: "1-on-1 Home Study Table Session",
+    category: "Home Study Sessions",
+    image: "/images/home-tuition-hero.jpg",
     caption:
-      "Well-lit, distraction-free classrooms in Guntur designed for focused daily learning and small-group interaction.",
-  },
-  {
-    id: "classroom-2",
-    title: "Interactive Whiteboard Learning Hall",
-    category: "Classroom Photos",
-    image: "/images/hero-learning.jpg",
-    caption:
-      "Spacious seating arrangement giving every student a clear view of the board and comfortable posture during classes.",
+      "Focused home tuition right at the student's study desk in Guntur—calm, distraction-free, and comfortable.",
   },
   {
     id: "teaching-1",
@@ -475,31 +467,23 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     category: "Teaching Activities",
     image: "/images/gallery-teaching.jpg",
     caption:
-      "Faculty checking individual steps, clarifying doubts on the spot, and reinforcing problem-solving habits.",
-  },
-  {
-    id: "teaching-2",
-    title: "Concept-First Board Explanations",
-    category: "Teaching Activities",
-    image: "/images/hero-learning.jpg",
-    caption:
-      "Step-by-step concept demonstrations with active student participation across Telugu and English mediums.",
+      "Home tutor checking individual steps, clarifying doubts on the spot, and building neat problem-solving habits.",
   },
   {
     id: "faculty-1",
-    title: "Dedicated Aakash Bright Kids Faculty",
-    category: "Faculty Photos",
+    title: "Dedicated Aakash Bright Kids Tutors",
+    category: "Faculty & Tutors",
     image: "/images/gallery-faculty.jpg",
     caption:
-      "Our approachable and experienced mentors committed to academic excellence and personal student care.",
+      "Our approachable and experienced home tutors committed to academic excellence and personal student care.",
   },
   {
     id: "student-1",
-    title: "Guided Practice & Activity Session",
+    title: "Guided Home Practice & Activity Session",
     category: "Student Activities",
     image: "/images/gallery-student-activity.jpg",
     caption:
-      "Young learners building confidence through collaborative worksheets, flashcards, and mentored practice.",
+      "Young learners building confidence through worksheets, flashcards, and guided practice with tutor supervision.",
     permissionNote: "Shared with parent/guardian permission",
   },
 ];

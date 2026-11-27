@@ -12,9 +12,9 @@ export function Footer() {
           <div className="space-y-4">
             <Logo inverted />
             <p className="text-sm leading-relaxed text-slate-300">
-              Trusted tuition &amp; competitive coaching in Guntur offering
-              concept-based learning, personal attention, and regular progress
-              tracking from LKG to Graduation.
+              Trusted 1-on-1 home tuitions across Guntur offering concept-based
+              learning, personal attention, and regular progress tracking from
+              LKG to Graduation.
             </p>
             <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-amber-300">
               <span>Mediums: Telugu &amp; English</span>
@@ -114,7 +114,7 @@ export function Footer() {
                 href="/contact"
                 className="inline-flex items-center rounded-lg border border-white/20 px-3.5 py-2 text-xs font-bold text-white hover:bg-white/10 transition-colors"
               >
-                Locate on Map
+                Book Home Tutor
               </Link>
             </div>
           </div>

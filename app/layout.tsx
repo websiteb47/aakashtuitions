@@ -3,6 +3,7 @@ import { Plus_Jakarta_Sans, Lora } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 
 const plusJakarta = Plus_Jakarta_Sans({
   variable: "--font-plus-jakarta",
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
     template: "%s | Aakash Bright Kids, Guntur",
   },
   description:
-    "Aakash Bright Kids tuition & coaching centre in Guntur offering concept-based coaching in Telugu & English mediums from LKG to Graduation, IIT-JEE, IIIT, and competitive exams.",
+    "Aakash Bright Kids provides dedicated 1-on-1 home tuitions in Guntur across Telugu & English mediums from LKG to Graduation, IIT-JEE, IIIT, and competitive exams.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
+        <WhatsAppFloat />
       </body>
     </html>
   );

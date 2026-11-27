@@ -45,12 +45,12 @@ export default function HomePage() {
             </h1>
 
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
-              Trusted concept-based tuition and entrance coaching in Guntur for{" "}
+              Trusted <strong>1-on-1 home tuitions</strong> across Guntur for{" "}
               <strong className="font-semibold text-white">
                 Telugu &amp; English Medium
               </strong>{" "}
-              students. Small batches, dedicated mentors, and regular progress
-              reports that help every student thrive.
+              students. Verified home tutors visit your home with personalized
+              attention and regular progress reports.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3.5">
@@ -110,8 +110,8 @@ export default function HomePage() {
             <div className="relative overflow-hidden rounded-3xl border border-white/15 bg-white/5 p-2 shadow-2xl">
               <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
                 <Image
-                  src="/images/hero-learning.jpg"
-                  alt="Teacher guiding students at Aakash Bright Kids classroom"
+                  src="/images/home-tuition-hero.jpg"
+                  alt="Home tutor teaching student one-on-one at home for Aakash Bright Kids"
                   fill
                   priority
                   className="object-cover"
@@ -121,7 +121,7 @@ export default function HomePage() {
               <div className="mt-2 flex items-center justify-between rounded-2xl bg-[#0b1f33]/90 px-4 py-3 text-xs">
                 <div className="flex items-center gap-2 text-slate-200">
                   <MapPinIcon className="h-4 w-4 text-amber-400" />
-                  <span>Guntur • Safe &amp; Supportive Campus</span>
+                  <span>Guntur • 1-on-1 Home Tuitions</span>
                 </div>
                 <a
                   href={SITE_INFO.phoneHref}
@@ -147,10 +147,10 @@ export default function HomePage() {
                 Building Confident Learners, Step by Step
               </h2>
               <p className="mt-4 text-base leading-relaxed text-slate-600">
-                Located in <strong>Guntur</strong>, Aakash Bright Kids is a
-                dedicated tuition and coaching centre committed to nurturing
-                curiosity, discipline, and academic excellence across every stage
-                of a student&apos;s journey—from joyful{" "}
+                Serving families across <strong>Guntur</strong>, Aakash Bright
+                Kids is a dedicated <strong>home tuition service</strong>{" "}
+                committed to nurturing curiosity, discipline, and academic
+                excellence right at your doorstep—from joyful{" "}
                 <strong>LKG &amp; UKG</strong> foundations to{" "}
                 <strong>
                   School Education, Intermediate, Degree &amp; Graduation
@@ -158,7 +158,7 @@ export default function HomePage() {
                 , and competitive exams like <strong>IIT-JEE &amp; IIIT</strong>.
               </p>
               <p className="mt-3 text-base leading-relaxed text-slate-600">
-                With instruction tailored for both{" "}
+                With dedicated 1-on-1 tutors for both{" "}
                 <strong>Telugu and English medium</strong> students, our
                 teachers ensure that language is never a barrier to mastering
                 Mathematics, Science, Languages, or Commerce.
@@ -166,10 +166,10 @@ export default function HomePage() {
 
               <div className="mt-6 grid gap-3 sm:grid-cols-2">
                 {[
-                  "LKG to Graduation under one roof",
-                  "Dedicated Telugu & English medium batches",
-                  "Weekly assessments & parent feedback",
-                  "Doubt-clearing clinics before every exam",
+                  "LKG to Graduation at your home",
+                  "Dedicated Telugu & English medium tutors",
+                  "Weekly home tests & parent feedback",
+                  "Zero commute & flexible visit timings",
                 ].map((point) => (
                   <div
                     key={point}
@@ -443,13 +443,13 @@ export default function HomePage() {
               </span>
               <div>
                 <div className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                  Centre Location
+                  Home Tuition Area
                 </div>
                 <Link
                   href="/contact"
                   className="mt-0.5 block text-base font-extrabold text-[#0f2942] hover:text-amber-600"
                 >
-                  {SITE_INFO.locationShort} (View Map)
+                  Across {SITE_INFO.locationShort} (Book Tutor)
                 </Link>
               </div>
             </div>
