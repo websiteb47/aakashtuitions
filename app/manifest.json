@@ -1,0 +1,22 @@
+{
+  "name": "Aakash Bright Kids",
+  "short_name": "Aakash Bright Kids",
+  "description": "Dedicated 1-on-1 home tuitions in Guntur from LKG to Graduation, IIT-JEE, IIIT, and competitive exams.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf9f5",
+  "theme_color": "#0f2942",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
+

@@ -8,7 +8,7 @@ import { CloseIcon, ShieldCheckIcon } from "./Icons";
 const CATEGORIES: GalleryCategory[] = [
   "All",
   "Home Study Sessions",
-  "Teaching Activities",
+  // "Teaching Activities",
   "Student Activities",
 ];
 

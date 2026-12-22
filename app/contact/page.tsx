@@ -147,10 +147,10 @@ export default function ContactPage() {
                 <MapPinIcon className="h-5 w-5 text-amber-600" />
                 <div>
                   <h2 className="text-base font-extrabold text-[#0f2942]">
-                    Home Tuition Coverage in {SITE_INFO.locationShort}
+                    Home Tuition Office in {SITE_INFO.locationShort}
                   </h2>
                   <p className="text-xs text-slate-500">
-                    Google Maps view of our Guntur home tuition service area
+                    Google Maps view of our Guntur home tuition office
                   </p>
                 </div>
               </div>
@@ -171,7 +171,7 @@ export default function ContactPage() {
                 width="100%"
                 height="100%"
                 loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
+                referrerPolicy="strict-origin-when-cross-origin"
                 className="h-full w-full border-0"
                 allowFullScreen
               />

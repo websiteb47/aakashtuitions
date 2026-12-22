@@ -10,9 +10,9 @@ export const SITE_INFO = {
   timings: "Mon – Sun: Flexible Home Visit Timings (6:00 AM – 9:00 PM)",
   email: "admissions@aakashbrightkids.in",
   mapsEmbedUrl:
-    "https://maps.google.com/maps?q=Guntur,Andhra+Pradesh,India&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3829.206873510408!2d80.44107797514103!3d16.312370584403233!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTbCsDE4JzQ0LjUiTiA4MMKwMjYnMzcuMiJF!5e0!3m2!1sen!2sin!4v1796103383762!5m2!1sen!2sin",
   mapsExternalUrl:
-    "https://www.google.com/maps/search/?api=1&query=Guntur+Andhra+Pradesh",
+    "https://www.google.com/maps/search/?api=1&query=16.312370584403233,80.44107797514103",
 };
 
 export function getWhatsAppLink(customMessage?: string): string {
@@ -461,24 +461,24 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
       "Consistent daily practice and neat written work right at the student's home study desk in Guntur.",
     permissionNote: "Shared with parent/guardian permission",
   },
-  {
-    id: "real-teaching-1",
-    title: "1-on-1 Guided Home Supervision",
-    category: "Teaching Activities",
-    image: "/images/WhatsApp%20Image%202026-11-25%20at%2010.07.02%20(1).jpeg",
-    caption:
-      "Dedicated home tutor closely observing problem-solving steps and offering calm personal guidance.",
-    permissionNote: "Shared with parent/guardian permission",
-  },
-  {
-    id: "real-teaching-2",
-    title: "Personal Attention During Practice",
-    category: "Teaching Activities",
-    image: "/images/WhatsApp%20Image%202026-11-25%20at%2010.07.02.jpeg",
-    caption:
-      "Real-time notebook review and instant doubt clarification in a quiet, supportive home atmosphere.",
-    permissionNote: "Shared with parent/guardian permission",
-  },
+  // {
+  //   id: "real-teaching-1",
+  //   title: "1-on-1 Guided Home Supervision",
+  //   category: "Teaching Activities",
+  //   image: "/images/WhatsApp%20Image%202026-11-25%20at%2010.07.02%20(1).jpeg",
+  //   caption:
+  //     "Dedicated home tutor closely observing problem-solving steps and offering calm personal guidance.",
+  //   permissionNote: "Shared with parent/guardian permission",
+  // },
+  // {
+  //   id: "real-teaching-2",
+  //   title: "Personal Attention During Practice",
+  //   category: "Teaching Activities",
+  //   image: "/images/WhatsApp%20Image%202026-11-25%20at%2010.07.02.jpeg",
+  //   caption:
+  //     "Real-time notebook review and instant doubt clarification in a quiet, supportive home atmosphere.",
+  //   permissionNote: "Shared with parent/guardian permission",
+  // },
   {
     id: "real-student-1",
     title: "Early Foundation Number Practice",
@@ -496,12 +496,12 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     caption:
       "Focused home tuition right at the student's study desk in Guntur—calm, distraction-free, and comfortable.",
   },
-  {
-    id: "teaching-1",
-    title: "One-on-One Notebook & Concept Guidance",
-    category: "Teaching Activities",
-    image: "/images/gallery-teaching.jpg",
-    caption:
-      "Home tutor checking individual steps, clarifying doubts on the spot, and building neat problem-solving habits.",
-  },
+  // {
+  //   id: "teaching-1",
+  //   title: "One-on-One Notebook & Concept Guidance",
+  //   category: "Teaching Activities",
+  //   image: "/images/gallery-teaching.jpg",
+  //   caption:
+  //     "Home tutor checking individual steps, clarifying doubts on the spot, and building neat problem-solving habits.",
+  // },
 ];
